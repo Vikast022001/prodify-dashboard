@@ -1,0 +1,49 @@
+.analytics-container {
+  padding: 30px;
+  color: white;
+}
+
+.view-switcher {
+  display: flex;
+  gap: 10px;
+  background: #1a1d26;
+  padding: 8px;
+  border-radius: 10px;
+  width: fit-content;
+  margin: 20px 0;
+}
+
+.view-switcher button {
+  background: transparent;
+  color: #7a7d8f;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.view-switcher button.active {
+  background: #6c63ff; /* Purple Color */
+  color: white;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: #12141a;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #2a2d3a;
+}
+.animate-fade {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
